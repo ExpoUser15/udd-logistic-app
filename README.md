@@ -56,6 +56,15 @@ Digunakan oleh Superadmin atau Admin untuk mengontrol akses pengguna.
 Pengaturan akun pribadi Anda sendiri.
 - **Cara Penggunaan**: Buka profil akun Anda untuk mengubah informasi data diri, alamat email, maupun memperbarui password Anda untuk menjaga keamanan akun.
 
+### 💾 Backup Data (Pencadangan Data)
+Fitur untuk mencadangkan (backup) data sistem agar aman dan dapat dipulihkan jika terjadi sesuatu.
+- **Cara Penggunaan**: Akses fitur Backup pada aplikasi, lalu klik tombol untuk mengunduh atau menyimpan salinan data penting (seperti laporan dan inventaris). Pastikan Anda menyimpan file backup ini di tempat yang aman (misalnya flashdisk atau penyimpanan *cloud*).
+
+### 🔄 Pembaruan Otomatis (Auto-Update)
+Aplikasi ini dilengkapi dengan sistem pembaruan otomatis untuk memastikan Anda selalu mendapatkan fitur terbaru dan perbaikan sistem.
+- **Cara Kerja**: Setiap kali Anda membuka aplikasi, sistem akan mengecek versi terbaru secara otomatis. Jika versi baru tersedia, proses pengunduhan akan berjalan di latar belakang (*background*) tanpa mengganggu pekerjaan Anda.
+- **Instalasi**: Setelah pengunduhan pembaruan selesai, akan muncul notifikasi. Anda hanya perlu menutup aplikasi dan membukanya kembali (*restart*) untuk mengaplikasikan pembaruan tersebut.
+
 ---
 
 ## 4. Tips dan Informasi Tambahan
